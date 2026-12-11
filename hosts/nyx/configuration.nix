@@ -229,6 +229,8 @@
     configDir = "/home/wr4ng/.config/syncthing";
   };
 
+  services.tailscale.enable = true;
+
   # G-streamer: https://wiki.nixos.org/wiki/GStreamer
   environment.variables = {
     GST_PLUGIN_PATH = "/run/current-system/sw/lib/gstreamer-1.0/";
