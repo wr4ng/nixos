@@ -132,7 +132,6 @@
   programs.neovim.withRuby = false;
   programs.neovim.withPython3 = false;
   programs.yazi.shellWrapperName = "y";
-  programs.firefox.configPath = "${config.xdg.configHome}/mozilla/firefox";
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
